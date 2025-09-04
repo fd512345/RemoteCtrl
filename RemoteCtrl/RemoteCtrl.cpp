@@ -48,7 +48,7 @@ bool ChooseAutoInvoke(const CString& strPath) {
 	else if (ret == IDCANCEL) {
 		return false;
 	}
-	return true;
+	return true; 
 }
 void iocp(); 
 int main() 
