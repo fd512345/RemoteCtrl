@@ -50,8 +50,8 @@ bool ChooseAutoInvoke(const CString& strPath) {
 	}
 	return true;
 }
-void iocp();
-int main()
+void iocp(); 
+int main() 
 {
 	if (!CEdoyunTool::Init())return 1;
 
